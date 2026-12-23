@@ -46,5 +46,5 @@ Un virus se extiende por la Tierra y las grandes empresas están a punto de cola
 
 ## Relacionados
 
-- Versión en Unity 6: rama `Empren/Tema-5` de `Epic-Repository` (privado).
+- Versión en Unity 6: rama [`Empren/Tema-5`](https://github.com/Epic-Wonder-Lab/Epic-Repository/tree/Empren/Tema-5) de [Epic-Repository](https://github.com/Epic-Wonder-Lab/Epic-Repository) (privado).
 - Anterior: [EpicTeam-Tema-4](https://github.com/Epic-Wonder-Lab/EpicTeam-Tema-4). Siguiente: [Epic-Tema6](https://github.com/Epic-Wonder-Lab/Epic-Tema6).
