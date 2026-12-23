@@ -7,7 +7,7 @@ Sala educativa 3D donde el alumnado viaja a Marte y aprende a reconocer 9 modelo
 | | |
 |---|---|
 | **Programa** | Emprendimiento, primer trimestre |
-| **Público** | Kids (5-12 años), Next (13-17), Old y Genuine (edades por confirmar) |
+| **Público** | Kids (5-12 años), Next (13-17), Old (18 en adelante), Genuine (edades por confirmar) |
 | **Tecnología** | Unity 2021.3.21f1, publicado en Spatial |
 | **Estado** | Por confirmar. Último cambio antes de este README: marzo de 2026 |
 
